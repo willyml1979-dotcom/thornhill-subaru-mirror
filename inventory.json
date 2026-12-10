@@ -1,6 +1,6 @@
 {
   "dealership": "Thornhill Subaru",
-  "generated_at": "2026-11-18T21:01:32",
+  "generated_at": "2026-12-10T14:32:13",
   "vehicle_count": 52,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -8,7 +8,7 @@
     {
       "name": "2006 Honda Element Y Pkg",
       "vin": "5J6YH28746L801332",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/bbbc94d6f644.html",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/e4e061489a00.html",
       "year": 2006,
       "make": "Honda",
       "model": "Element Y Pkg",
@@ -17,20 +17,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Ford Focus Hatchback SE",
-      "vin": "1FADP3K27EL290469",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/26acbd5e83ab.html",
-      "year": 2014,
-      "make": "Ford",
-      "model": "Focus",
-      "condition": "used",
-      "price": 9995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2015 Jeep Wrangler Sport",
       "vin": "1C4AJWAG3FL700232",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/beb283db67b6.html",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/a0aa32982b63.html",
       "year": 2015,
       "make": "Jeep",
       "model": "Wrangler",
@@ -39,20 +28,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Mazda CX-3 GS",
-      "vin": "JM1DKBC78G0106870",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/84b25b894f7a.html",
-      "year": 2016,
-      "make": "Mazda",
-      "model": "CX-3",
-      "condition": "used",
-      "price": 14999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Chevrolet Cruze Hatchback LT",
       "vin": "3G1BE6SM2JS614080",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/7c2f7ababfed.html",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/71831eabd672.html",
       "year": 2018,
       "make": "Chevrolet",
       "model": "Cruze",
@@ -63,34 +41,12 @@
     {
       "name": "2019 Buick Enclave Essence",
       "vin": "5GAEVAKW9KJ148225",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/33011b24828c.html",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/2d9827ee9112.html",
       "year": 2019,
       "make": "Buick",
       "model": "Enclave",
       "condition": "used",
       "price": 27995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Subaru Outback Touring",
-      "vin": "4S4BSDGC3K3387344",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/887892cb3452.html",
-      "year": 2019,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "used",
-      "price": 25999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Toyota 4Runner ",
-      "vin": "JTEBU5JR9K5693367",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/722300747b06.html",
-      "year": 2019,
-      "make": "Toyota",
-      "model": "4Runner",
-      "condition": "used",
-      "price": 49999.0,
       "price_currency": "CAD"
     },
     {
@@ -105,6 +61,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020 Subaru Outback Limited",
+      "vin": "4S4BTDNC4L3237664",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/4f37ba999e37.html",
+      "year": 2020,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "used",
+      "price": 28995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Subaru Crosstrek Sport",
+      "vin": "JF2GTAGC0M8237480",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/3690ef8c6763.html",
+      "year": 2021,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "used",
+      "price": 26995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Subaru Forester Wilderness",
       "vin": "JF2SKELC3PH519112",
       "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/cc614d36d8ec.html",
@@ -113,6 +91,28 @@
       "model": "Forester",
       "condition": "used",
       "price": 36995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Subaru Forester Wilderness",
+      "vin": "JF2SKELC1PH542176",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/593bd84322b3.html",
+      "year": 2023,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "used",
+      "price": 36995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Subaru Crosstrek Onyx",
+      "vin": "JF2GUHFC1SH210051",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/0b81d3fd34c2.html",
+      "year": 2025,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "used",
+      "price": 34999.0,
       "price_currency": "CAD"
     },
     {
