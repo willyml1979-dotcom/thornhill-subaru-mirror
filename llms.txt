@@ -4,7 +4,7 @@
 
 ## Inventory
 - [Used vehicles](https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/used/): 10 vehicles, updated regularly
-- [New vehicles](https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/): 42 vehicles, updated regularly
+- [New vehicles](https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/): 59 vehicles, updated regularly
 - [Inventory feed](https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/inventory.json): structured JSON, index of all vehicles with VIN, year, make, model and price; full details are on each vehicle page
 
 ## Resources

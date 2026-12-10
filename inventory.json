@@ -1,7 +1,7 @@
 {
   "dealership": "Thornhill Subaru",
-  "generated_at": "2026-12-10T14:32:13",
-  "vehicle_count": 52,
+  "generated_at": "2026-12-10T16:36:54",
+  "vehicle_count": 69,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -127,17 +127,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Crosstrek Hybrid Hybrid Limited AWD",
-      "vin": "JF2GUSND5T8225330",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/99cf2ef4820f.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid Hybrid",
-      "condition": "new",
-      "price": 43416.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Crosstrek Hybrid Hybrid Limited",
       "vin": "JF2GUSND7T8257190",
       "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/cbb3dc5bf89f.html",
@@ -182,6 +171,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Subaru Crosstrek Touring AWD",
+      "vin": "JF2GUHDC0T8239576",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/d73282f20389.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36428.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Subaru Crosstrek Limited",
       "vin": "JF2GUHNC5T8259160",
       "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/dae90d7bee1a.html",
@@ -194,41 +194,8 @@
     },
     {
       "name": "2026 Subaru Crosstrek Onyx",
-      "vin": "JF2GUHFC0T8270923",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/66f968749833.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 37927.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Crosstrek Onyx",
       "vin": "JF2GUHFC2T8267344",
       "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/1e326d22db11.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 37927.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Crosstrek Touring",
-      "vin": "JF2GUHDC8T8279551",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/fbe18f6b2937.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 36427.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Crosstrek Onyx",
-      "vin": "JF2GUHFC8T8289638",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/34a58769861b.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Crosstrek",
@@ -249,8 +216,41 @@
     },
     {
       "name": "2026 Subaru Crosstrek Touring",
-      "vin": "JF2GUHDC5T8288952",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/085a1387f99a.html",
+      "vin": "JF2GUHDC1T8291119",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/7e8bc621e2e7.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36427.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Crosstrek Onyx",
+      "vin": "JF2GUHFC0T8289942",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/dbff55c03367.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 37927.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Crosstrek Onyx",
+      "vin": "JF2GUHFC9T8295934",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/781ee2966535.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 37927.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Crosstrek Touring",
+      "vin": "JF2GUHDC7T8295482",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/929917a5e951.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Crosstrek",
@@ -260,8 +260,41 @@
     },
     {
       "name": "2026 Subaru Crosstrek Touring",
-      "vin": "JF2GUHDC1T8291119",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/7e8bc621e2e7.html",
+      "vin": "JF2GUHDCXT8241996",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/08eca341c852.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36427.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Crosstrek Limited",
+      "vin": "JF2GUHNC3T8297731",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/af42f5cefd70.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 40390.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Crosstrek Onyx",
+      "vin": "JF2GUHFC3T8295606",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/ac8a3460f0bd.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 37927.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Crosstrek Touring",
+      "vin": "JF2GUHDC8T8279551",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/6b1a688b0961.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Crosstrek",
@@ -281,17 +314,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Forester Hybrid Premier",
-      "vin": "JF2SLSTD5TH464192",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/c9f0da8d1d8a.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 51527.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Sport",
       "vin": "JF2SLDHCXTH463065",
       "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/d8a74db269b8.html",
@@ -299,18 +321,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 44527.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Convenience",
-      "vin": "JF2SLDACXTH468549",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/7500759b7f83.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 37027.0,
+      "price": 42277.0,
       "price_currency": "CAD"
     },
     {
@@ -380,17 +391,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Touring",
-      "vin": "JF2SLDDC7TH476409",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/ce556dce56a9.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 42027.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Limited",
       "vin": "JF2SLDRC3TH476688",
       "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/958220e8d2ad.html",
@@ -435,6 +435,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Subaru Forester Sport",
+      "vin": "JF2SLDHC6TH476377",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/85b1dcf92283.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 44527.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Subaru Forester Hybrid Premier",
       "vin": "JF2SLSTD4TH478844",
       "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/9e1fdf1d0f7c.html",
@@ -457,42 +468,97 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Premier",
-      "vin": "JF2SLDTCXTH479368",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/2a76b23a6770.html",
+      "name": "2026 Subaru Forester Touring",
+      "vin": "JF2SLDDC1TH479046",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/d7bfdc986326.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 48527.0,
+      "price": 42027.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Outback Premier XT",
-      "vin": "JF2BURJD9TY556172",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/63e85a8afa4f.html",
+      "name": "2026 Subaru Forester Hybrid Premier",
+      "vin": "JF2SLSTD8TH483285",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/c1ff787554f8.html",
       "year": 2026,
       "make": "Subaru",
-      "model": "Outback",
+      "model": "Forester Hybrid",
       "condition": "new",
-      "price": 54027.0,
+      "price": 51527.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Hybrid Premier",
+      "vin": "JF2SLSTD0TH483300",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/d166523a2471.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester Hybrid",
+      "condition": "new",
+      "price": 51527.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Touring",
+      "vin": "JF2SLDDCXTH479062",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/9a5177df55a8.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 42027.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Touring",
+      "vin": "JF2SLDDC9TH478971",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/e75fe6729b88.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 42027.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Sport",
+      "vin": "JF2SLDHCXTH483235",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/0044566aeacb.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 44527.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Limited",
+      "vin": "JF2SLDRC2TH483096",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/236fd54f98ec.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 46527.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Convenience",
+      "vin": "JF2SLDAC9TH483978",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/077749e5ad15.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 37027.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026 Subaru Outback Touring",
       "vin": "JF2BUPCD3TY590366",
       "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/b9118dbc58a6.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 43727.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Touring",
-      "vin": "JF2BUPCD7TY595487",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/5c2a3132df1a.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Outback",
@@ -523,17 +589,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Outback Premier XT",
-      "vin": "JF2BURJD1TY594317",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/ba5ba3e18971.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 54027.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Outback Wilderness",
       "vin": "JF2BURLD7TY592908",
       "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/e5e8bbea3f85.html",
@@ -556,14 +611,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Trailseeker Premium",
-      "vin": "JTMBGAHCXTY003499",
-      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/83fb4750e788.html",
+      "name": "2026 Subaru Outback Premier XT",
+      "vin": "JF2BURJD4TY597065",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/d97169d6bfa0.html",
       "year": 2026,
       "make": "Subaru",
-      "model": "Trailseeker Premium",
+      "model": "Outback",
       "condition": "new",
-      "price": 63821.0,
+      "price": 54027.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Outback Touring",
+      "vin": "JF2BUPCD2TY604290",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/f752a07e2ba5.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 43727.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Outback Touring",
+      "vin": "JF2BUPCD8TY616685",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/7dfa02c6c914.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 43727.0,
       "price_currency": "CAD"
     },
     {
@@ -575,6 +652,116 @@
       "model": "WRX",
       "condition": "new",
       "price": 49627.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Onyx",
+      "vin": "JF2GUSGD2V8208415",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/96e769270b13.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid",
+      "condition": "new",
+      "price": 39490.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Onyx",
+      "vin": "JF2GUSGD0V8212740",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/c47165891656.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid",
+      "condition": "new",
+      "price": 40021.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Touring",
+      "vin": "JF2GUHDC7V8208649",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/fae837ece646.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36927.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Touring",
+      "vin": "JF2GUHDCXV8208385",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/2b06cc31c36b.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36927.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Touring",
+      "vin": "JF2GUHDC9V8208751",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/d170991b6db1.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36927.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Wilderness",
+      "vin": "JF2BURMD9VY460427",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/f64dd7d6633d.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 53327.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Premier XT",
+      "vin": "JF2BURJDXVY460103",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/519edc395131.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 55927.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Touring",
+      "vin": "JF2BUPCD7VY461677",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/08e080ee78f5.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 44527.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Uncharted Sport",
+      "vin": "JTMAAAAE8VJ029667",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/5a836149a0fa.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Uncharted Sport",
+      "condition": "new",
+      "price": 51121.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Uncharted Sport",
+      "vin": "JTMAAAAE9VJ035042",
+      "url": "https://willyml1979-dotcom.github.io/thornhill-subaru-mirror/new/279253ce4829.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Uncharted Sport",
+      "condition": "new",
+      "price": 51121.0,
       "price_currency": "CAD"
     }
   ]
